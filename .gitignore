@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch / Models
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# YOLO outputs
+runs/
+results/
+weights/
+
+# Datasets (VERY IMPORTANT)
+data/
+datasets/
+coco_car_yolo/
+*.zip
+*.tar
+*.tar.gz
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+tmp/
+cache/
